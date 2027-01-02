@@ -5,7 +5,7 @@ Firmware and control page for the SES-imagotag V300 5.9" BWRY GU510, a four-colo
 > **Links:** [Web Control Page (PWA)](https://steanlab.github.io/gecko-slide/) | [Releases](https://github.com/steanlab/gecko-slide/releases) | [Hackaday.io](https://hackaday.io/project/207941-gecko-slide-open-firmware-for-ses-v300-59-bwry) | [Hackster.io](https://www.hackster.io/steanlab/gecko-slide-open-firmware-for-ses-v300-5-9-bwry-82dd8f)
 > Looking for Home Assistant or Zigbee instead of standalone BLE? Check out [thmgpl/imagotag-v300-zigbee](https://github.com/thmgpl/imagotag-v300-zigbee).
 
-<img src="docs/images/gecko-slide.jpg" alt="SES-imagotag V300 (GU510, EDG3-0590A) tag running Gecko Slide firmware" width="100%">
+<img src="docs/images/gecko-slide-cat.jpg" alt="SES-imagotag V300 (GU510, EDG3-0590A) tag running Gecko Slide firmware" width="100%">
 
 ## What it does
 
